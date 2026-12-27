@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">Tensor Tune</string>
+
+    <!-- Navigation -->
+    <string name="nav_overview">Overview</string>
+    <string name="nav_tune">Tune</string>
+    <string name="nav_diagnostics">Diagnostics</string>
+    <string name="nav_profiles">Profiles</string>
+
+    <!-- Dashboard -->
+    <string name="hero_subtitle">Pixel 8a Hardware Optimizer</string>
+    <string name="device_match_pixel_8a">Verified Pixel 8a • akita</string>
+    <string name="device_other_mode">Pixel 8a Guide • Live Telemetry</string>
+    <string name="score_label">Optimization Score</string>
+    <string name="live_badge">LIVE</string>
+    <string name="refresh_tooltip">Refresh telemetry</string>
+    <string name="priority_actions_title">Priority Actions</string>
+    <string name="see_all_action">See All</string>
+    <string name="all_tuned_title">Every optimization verified</string>
+    <string name="all_tuned_subtitle">Your tuning checklist is complete. Monitor live thermals in Diagnostics.</string>
+    <string name="active_profile_label">Active Profile</string>
+    <string name="metric_battery">Battery</string>
+    <string name="metric_memory">Memory</string>
+    <string name="metric_storage">Storage</string>
+    <string name="metric_thermal">Thermal</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="mark_done">Mark Done</string>
+
+    <!-- Tune screen -->
+    <string name="tune_screen_title">Tuning Playbook</string>
+    <string name="tune_screen_subtitle">Authentic Android adjustments for Tensor G3, modem, camera &amp; Actua OLED.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_completed">Done</string>
+    <string name="empty_filter_title">Nothing matches this filter</string>
+    <string name="empty_filter_subtitle">Try switching categories, visual filter, or view all optimizations.</string>
+    <string name="recommended_for_profile">Recommended</string>
+    <string name="menu_path_label">Path</string>
+    <string name="why_it_helps_label">Why it helps Pixel 8a</string>
+    <string name="visual_impact_label">Visual Impact</string>
+    <string name="stock_default_label">Stock Default</string>
+    <string name="how_to_revert_label">How to Revert</string>
+    <string name="launch_settings_action">Open in Settings</string>
+    <string name="revert_this_item_action">Revert Setting</string>
+    <string name="settings_unavailable_msg">Could not open that system screen on this device.</string>
+    <string name="quick_backup_action">Save Backup</string>
+    <string name="quick_revert_guide_action">Revert Guide</string>
+
+    <!-- Revert guide sheet -->
+    <string name="revert_guide_title">Stock Defaults &amp; Revert Guide</string>
+    <string name="revert_guide_subtitle">Because Android protects system settings, use these exact steps to undo changes you applied on your Pixel 8a.</string>
+    <string name="revert_guide_empty">No optimizations are currently marked as changed. Toggle items in the Tune tab to track them here.</string>
+    <string name="revert_mark_undone">Mark Reverted</string>
+    <string name="revert_clear_all">Reset All Checkmarks</string>
+    <string name="undo_last_action">Undo Last Change</string>
+
+    <!-- Diagnostics screen -->
+    <string name="diagnostics_title">Live Diagnostics</string>
+    <string name="diagnostics_subtitle">Real-time hardware readings from Android system APIs.</string>
+    <string name="section_power_thermal">Battery &amp; Thermals</string>
+    <string name="section_memory_storage">Memory &amp; Storage</string>
+    <string name="section_display_motion">Display &amp; 120Hz Motion</string>
+    <string name="section_hardware_specs">Hardware &amp; Network</string>
+    <string name="temp_history_label">Thermal Trend (Recent Samples)</string>
+    <string name="waiting_for_samples">Collecting live readings…</string>
+    <string name="motion_test_title">Frame Fluidity Meter</string>
+    <string name="motion_test_subtitle">Verify smooth 60Hz or 120Hz frame delivery directly on screen.</string>
+    <string name="start_motion_test">Start Test</string>
+    <string name="stop_motion_test">Stop Test</string>
+    <string name="oled_check_title">OLED Uniformity Check</string>
+    <string name="launch_oled_check">Inspect Screen</string>
+    <string name="oled_tap_hint">Tap to cycle color • Back to close</string>
+    <string name="haptic_test_action">Test Haptics</string>
+    <string name="app_battery_status_title">Battery Optimization Status</string>
+    <string name="app_battery_unrestricted">Unrestricted (No OS doze throttling)</string>
+    <string name="app_battery_optimized">Optimized (Standard Android power rules)</string>
+    <string name="manage_battery_access">Manage</string>
+    <string name="clear_memory_note">Android manages LPDDR5X RAM automatically. Use Running Services in Developer Options to inspect heavy background apps.</string>
+    <string name="open_dev_options">Developer Options</string>
+
+    <!-- Profiles & Backup screen -->
+    <string name="profiles_title">Profiles &amp; Backups</string>
+    <string name="profiles_subtitle">Choose your tuning target, save snapshots, or revert changes anytime.</string>
+    <string name="backup_section_title">Backup &amp; Revert Center</string>
+    <string name="backup_section_subtitle">Save snapshots before making tweaks, export to a JSON file, or restore anytime.</string>
+    <string name="save_snapshot_button">Save Snapshot</string>
+    <string name="export_backup_file">Export JSON</string>
+    <string name="import_backup_file">Import JSON</string>
+    <string name="no_snapshots_hint">No saved snapshots yet. Save one before tuning so you can restore your exact setup later.</string>
+    <string name="restore_snapshot_action">Restore</string>
+    <string name="delete_snapshot_action">Delete snapshot</string>
+    <string name="save_snapshot_dialog_title">Save Tuning Backup</string>
+    <string name="save_snapshot_dialog_hint">Snapshot name (e.g., Before Travel)</string>
+    <string name="dialog_save">Save</string>
+    <string name="preferences_section">Preferences</string>
+    <string name="pref_temp_unit">Temperature Unit</string>
+    <string name="pref_theme_mode">Appearance</string>
+    <string name="pref_refresh_interval">Telemetry Interval</string>
+    <string name="pref_export_report">Share Text Diagnostic Report</string>
+    <string name="pref_reset_checklist">Reset Checklist</string>
+    <string name="reset_dialog_title">Reset optimization checklist?</string>
+    <string name="reset_dialog_body">All completed items will return to pending. A safety undo snapshot will be kept so you can restore them if needed. Your actual phone settings will not be changed.</string>
+    <string name="dialog_confirm_reset">Reset</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="report_chooser_title">Share Pixel 8a Diagnostic Report</string>
+    <string name="about_section_title">Device Spec Baseline</string>
+    <string name="about_pixel_8a_baseline">Pixel 8a reference: Tensor G3 • 8 GB LPDDR5X • 6.1" 120Hz Actua OLED • 4,492 mAh</string>
+    <string name="backup_saved_toast">Backup snapshot saved.</string>
+    <string name="backup_restored_toast">Restored snapshot. Tap Undo if you change your mind.</string>
+    <string name="backup_exported_toast">Backup JSON exported successfully.</string>
+    <string name="backup_imported_toast">Restored tuning backup from file.</string>
+    <string name="backup_error_toast">Could not process backup file.</string>
+    <string name="undo_complete_toast">Previous state restored.</string>
+</resources>
